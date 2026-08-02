@@ -1,0 +1,77 @@
+{
+  "name": "Template",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "dist/shared"
+      },
+      "Packages": {
+        "$path": "Packages"
+      },
+      "Templates": {
+        "$path": "assets/templates_gen"
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "dist/server"
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "EnableMouseLockOption": false
+      },
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "dist/client"
+        }
+      }
+    },
+    "ReplicatedFirst": {
+      "$path": "dist/client/replicated_first"
+    },
+    "Workspace": {
+      "World": {
+        "$path": "assets/static_gen"
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Ambient": [
+          0.2745,
+          0.2745,
+          0.2745
+        ],
+        "Brightness": 3,
+        "ColorShift_Bottom": [
+          0,
+          0,
+          0
+        ],
+        "ColorShift_Top": [
+          0,
+          0,
+          0
+        ],
+        "EnvironmentDiffuseScale": 1,
+        "EnvironmentSpecularScale": 1,
+        "GlobalShadows": true,
+        "LightingStyle": "Soft",
+        "OutdoorAmbient": [
+          0.2745,
+          0.2745,
+          0.2745
+        ],
+        "PrioritizeLightingQuality": true,
+        "ClockTime": 13.5,
+        "GeographicLatitude": 0,
+        "TimeOfDay": "13:30:00",
+        "ExposureCompensation": 0,
+        "Technology": "Future"
+      },
+      "$path": "assets/lighting_gen"
+    }
+  }
+}

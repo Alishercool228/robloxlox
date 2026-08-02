@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    name: Lint, format & build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      # Installs every tool pinned in rokit.toml (rojo, darklua, zap, lune,
+      # stylua, selene, wally, ...) with --no-trust-check for CI.
+      - name: Install toolchain (Rokit)
+        uses: CompeyDev/setup-rokit@v0.1.2
+
+      - name: Install packages (Wally)
+        run: wally install
+
+      - name: Lint (Selene)
+        run: selene src
+
+      - name: Check formatting (StyLua)
+        run: stylua --check src scripts build.luau dev.luau
+
+      # Regenerates Zap modules, runs darklua, and builds bin/Game.rbxl —
+      # fails the job if anything doesn't compile.
+      - name: Build place file
+        run: lune run build

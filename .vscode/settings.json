@@ -1,0 +1,10 @@
+{
+  "files.eol": "\n",
+  "stylua.targetReleaseVersion": "latest",
+  "[luau]": {
+    "editor.defaultFormatter": "JohnnyMorganz.stylua",
+    "editor.formatOnSave": true
+  },
+  "luau-lsp.completion.imports.enabled": true,
+  "luau-lsp.sourcemap.rojoProjectFile": "base.project.json"
+}

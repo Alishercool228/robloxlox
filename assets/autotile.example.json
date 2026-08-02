@@ -1,0 +1,50 @@
+{
+  "output": "src/shared/constants/AutotileAtlas.luau",
+  "uvInset": 1,
+  "sets": {
+    "terrain_256": {
+      "texture": "rbxassetid://PASTE_TERRAIN_TILESET_ASSET_ID",
+      "tileSize": [256, 256],
+      "atlasSize": [1024, 1024],
+      "regions": {
+        "terrain_grass_center": {
+          "cell": [0, 0],
+          "size": [1, 1]
+        },
+        "terrain_sand_center": {
+          "cell": [1, 0],
+          "size": [1, 1]
+        },
+        "terrain_blend_large": {
+          "cell": [0, 1],
+          "size": [2, 2],
+          "uvInset": 2
+        }
+      }
+    },
+    "buildings_512": {
+      "texture": "rbxassetid://PASTE_BUILDINGS_TILESET_ASSET_ID",
+      "tileSize": [512, 512],
+      "atlasSize": [2048, 1024],
+      "regions": {
+        "building_roof_red": {
+          "cell": [0, 0],
+          "size": [1, 1]
+        },
+        "building_wall_stone_wide": {
+          "cell": [1, 0],
+          "size": [2, 1]
+        }
+      }
+    },
+    "decor_pixels": {
+      "texture": "rbxassetid://PASTE_DECOR_TILESET_ASSET_ID",
+      "tileSize": [96, 96],
+      "atlasSize": [512, 512],
+      "regions": {
+        "decor_crate_small": [0, 0, 96, 96],
+        "decor_barrel_small": [96, 0, 96, 96]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# Build outputs (generated — never commit)
+Packages
+dist
+bin
+sourcemap.json
+base.project.json
+assets/*_gen/
+
+# Generated wiki/docs
+docs
+
+# Roblox Studio lock files
+*.rbxl.lock
+*.rbxlx.lock
+
+# Editor: commit shared settings, ignore everything else
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea
+
+# Scratch
+tmp
+
+# Claude Code
+.claude/worktrees/
+.claude/settings.local.json

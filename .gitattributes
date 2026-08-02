@@ -1,0 +1,17 @@
+# Force LF line endings in the working tree on every platform, so StyLua and CI
+# stay consistent on Windows (core.autocrlf would otherwise check files out as
+# CRLF, which trips `stylua --check`). After adding this, run:
+#   git add --renormalize .
+* text=auto eol=lf
+
+# Binary assets must never be line-ending normalized.
+*.rbxm  binary
+*.rbxmx binary
+*.rbxl  binary
+*.rbxlx binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.ico   binary
+*.ogg   binary
+*.mp3   binary

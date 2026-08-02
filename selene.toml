@@ -1,0 +1,7 @@
+std = "roblox+lune"
+exclude = ["src/client/Network.luau", "src/server/Network.luau", "src/shared/assets/**/*.luau"]
+
+[rules]
+incorrect_standard_library_use = "allow"
+unresolved_module = "allow"
+mixed_table = "allow"

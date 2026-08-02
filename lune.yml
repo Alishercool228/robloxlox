@@ -1,0 +1,18 @@
+name: lune
+globals:
+  fs:
+    any: true
+  net:
+    any: true
+  process:
+    any: true
+  stdio:
+    any: true
+  task:
+    any: true
+  serde:
+    any: true
+  datetime:
+    any: true
+  luau:
+    any: true

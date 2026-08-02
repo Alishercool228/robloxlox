@@ -1,0 +1,16 @@
+#:schema https://raw.githubusercontent.com/jackTabsCode/asphalt/refs/heads/main/schema.json
+
+# Replace id before running `asphalt sync`.
+[creator]
+type = "user"
+id = 0
+
+[codegen]
+style = "flat"
+strip_extensions = true
+content = false
+
+[inputs.images]
+path = "assets/images/**/*"
+output_path = "src/shared/assets"
+bleed = true
